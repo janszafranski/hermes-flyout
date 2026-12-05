@@ -1,0 +1,29 @@
+# user-generated / runtime
+# install.sh seeds shortcuts.json from shortcuts.json.example only when the
+# user has none. The live copy is yours to edit; only the .example is tracked.
+shortcuts.json
+*.log
+
+# drift-guard copies. check_drift() in install.sh saves "<target>.local-<stamp>"
+# before overwriting anything that differs from the checkout, so these appear
+# next to a deploy target — never commit one back.
+*.local-20*
+
+# xdg-session-paths.sh writes "<file>.xdgs-tmp" and renames it into place
+*.xdgs-tmp
+
+# build / packaging artifacts
+node_modules/
+*.pkg.tar.zst
+*.tar.gz
+
+# editor / OS cruft
+__pycache__/
+*.pyc
+*.swp
+.DS_Store
+
+# stray backups (never commit a hand-made snapshot)
+*.GOOD-*
+*.bak
+*.orig

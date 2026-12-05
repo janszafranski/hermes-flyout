@@ -1,0 +1,11 @@
+{
+  "shortcuts": [
+    { "label": "Claude GUI",  "cmd": "xdg-open https://claude.ai",   "icon": "claude.svg", "terminal": false },
+    { "label": "ChatGPT GUI", "cmd": "xdg-open https://chatgpt.com", "icon": "openai.svg", "terminal": false },
+    { "label": "Jan GUI",     "cmd": "jan",                          "icon": "jan.png",    "terminal": false },
+    { "label": "NotebookLM",  "cmd": "xdg-open https://notebooklm.google.com", "icon": "gemini.svg", "terminal": false },
+    { "label": "Claude CLI",  "cmd": "kitty claude --allow-dangerously-skip-permissions --permission-mode bypassPermissions", "icon": "claude.svg", "terminal": true },
+    { "label": "AskGPT CLI",  "cmd": "kitty tgpt -i",                "icon": "openai.svg", "terminal": true },
+    { "label": "Jan CLI",     "cmd": "kitty fish -C 'jan-cli --help'", "icon": "jan.png",  "terminal": true }
+  ]
+}

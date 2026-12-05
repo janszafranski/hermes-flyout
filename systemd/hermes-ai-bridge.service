@@ -1,0 +1,14 @@
+[Unit]
+Description=Hermes AI bridge (OpenAI-compatible endpoint for the Hermes flyout)
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/node %h/.local/bin/hermes-ai-bridge.js
+Restart=on-failure
+RestartSec=3
+Environment=HERMES_BRIDGE_PORT=8788
+Environment=HERMES_BRIDGE_TIMEOUT=600
+
+[Install]
+WantedBy=default.target
